@@ -1,0 +1,413 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+a {
+  margin: 0px;
+  padding: 0px;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+li {
+  list-style: none;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+/* Skip Content */
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 0;
+  background-color: rgb(151, 151, 186);
+  color: white;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/*
+  AppBar
+*/
+
+header {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+#logoku {
+  margin-right: auto;
+  margin-left: 20px;
+}
+#logoku img {
+  width: 100px;
+  height: 100px;
+}
+
+.app-bar {
+  padding: 8px 16px;
+  background-color: white;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+}
+
+.app-bar .app-bar__menu {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-bar .app-bar__menu button {
+  background-color: transparent;
+  width: 100%;
+  height: 100%;
+  border: none;
+  font-size: 2rem;
+  /* padding: 8px; */
+  cursor: pointer;
+}
+
+.app-bar .app-bar__brand {
+  display: flex;
+  align-items: center;
+}
+
+/* .app-bar .app-bar__brand h1 {
+  color: orange;
+  text-transform: uppercase;
+  font-size: 22px;
+  user-select: none;
+} */
+
+.app-bar .app-bar__navigation {
+  position: absolute;
+  box-sizing: border-box;
+  top: 150px;
+  left: -500px;
+  width: 120px;
+  transition: all 0.3s;
+  padding: 16px;
+  background-color: white;
+  overflow: hidden;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.app-bar .app-bar__navigation.open {
+  left: 20px;
+}
+
+.app-bar .app-bar__navigation ul li {
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.app-bar .app-bar__navigation ul li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: orange;
+  width: 100%;
+  padding: 0px auto;
+}
+
+.app-bar .app-bar__navigation ul li a:hover {
+  color: #ff6347; /* Ganti warna saat hover (misalnya warna merah tomat) */
+  transform: scale(1.2);
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+  border: 1px solid white;
+  border-radius: 8px;
+}
+
+/*
+  Main Content
+*/
+
+main {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 32px;
+
+  display: flex;
+  flex-direction: column;
+  row-gap: 32px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* hero */
+
+.hero__container {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__container img {
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: cover;
+  object-position: center;
+  /* filter: brightness(0.5); */
+}
+
+.hero__container h3 {
+  margin: 30px;
+  position: absolute;
+  font-size: 16px;
+  text-align: center;
+  color: white;
+}
+
+/* .content {
+	margin: 0 auto;
+	min-height: 100%;
+}
+
+.content .content__heading {
+	font-weight: normal;
+} */
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.restaurant {
+  flex-basis: 363px;
+  flex-grow: 1;
+  /* flex-shrink: 1; */
+  position: relative;
+  display: block;
+
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.restaurant__img {
+  width: 100%;
+  height: 100%;
+  min-height: 270px;
+  background-color: #bf17226a;
+  overflow: hidden;
+}
+
+.restaurant__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: 0.2s ease-in filter;
+  transition: 0.2s ease-in transform;
+}
+
+.restaurant__img img:hover {
+  cursor: pointer;
+
+  filter: brightness(0.7);
+  transform: scale(1.05);
+}
+
+.restaurant__content {
+  box-sizing: border-box;
+  width: 100%;
+
+  position: absolute;
+  bottom: 0px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+
+  grid-template-areas:
+    "name name"
+    "location rating";
+
+  row-gap: 8px;
+  column-gap: 16px;
+
+  padding: 16px;
+
+  background-color: #ffffffa9;
+}
+
+.restaurant__name {
+  grid-area: name;
+  display: flex;
+  gap: 16px;
+}
+
+.restaurant__city {
+  grid-area: location;
+  display: flex;
+  gap: 8px;
+}
+.restaurant__city p {
+  display: flex;
+  align-items: center;
+}
+
+.restaurant__rating {
+  grid-area: rating;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.restaurant__rating p {
+  display: flex;
+  align-items: center;
+}
+
+.restaurant__city svg {
+  height: 16px;
+  width: auto;
+}
+
+.restaurant__rating svg {
+  height: 16px;
+  width: auto;
+}
+
+.detail-image {
+  width: 100%;
+  max-width: 700px;
+  max-height: 500px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Like */
+
+.like {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #db0000;
+
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  border-radius: 50%;
+  border: 0;
+
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
+
+.loading {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  align-items: center;
+  border: 10px solid #ddd;
+  border-top-color: orange;
+  animation: loading 1s linear infinite;
+}
+@keyframes loading {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/*
+  Footer
+*/
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  gap: 20px;
+  font-weight: 400;
+  font-size: 1rem;
+  background-color: #ffffff;
+  border: 1px solid rgb(237, 232, 232);
+  color: rgb(22, 12, 12);
+  width: 100%;
+  list-style: none;
+}
+
+footer ul a {
+  color: black;
+  text-decoration: 0;
+}
+
+@media screen and (min-width: 659px) {
+  .app-bar {
+    grid-template-columns: 1fr auto;
+    padding: 8px 32px;
+  }
+
+  .app-bar .app-bar__brand h1 {
+    font-size: 1.5em;
+  }
+
+  .app-bar .app-bar__menu {
+    display: none;
+  }
+
+  .app-bar .app-bar__navigation {
+    position: static;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .app-bar .app-bar__navigation ul {
+    display: inline-flex;
+    gap: 16px;
+  }
+
+  .app-bar .app-bar__navigation ul li a {
+    display: flex;
+    align-items: center;
+    width: 120px;
+    text-align: center;
+    margin: 0;
+    justify-content: center;
+  }
+
+  .app-bar .app-bar__brand h1 {
+    font-size: 2em;
+  }
+}

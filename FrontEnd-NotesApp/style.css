@@ -1,0 +1,183 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #726969;
+  max-width: 1440px;
+  border: 1px solid black;
+  min-height: 100vh;
+  width: 100vw;
+  max-width: 100%;
+}
+
+.wrapper {
+  padding-block: 30px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.image-box img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 10px;
+}
+
+.image-box:hover {
+  transform: scale(1.05);
+}
+
+/* header {
+  background-color: #efeee7;
+  color: rgb(81, 78, 78);
+  padding: 30px;
+  text-align: center;
+  position: sticky;
+}
+
+h1 {
+  font-family: "Arapey", serif;
+  font-size: 5rem;
+  font-weight: 500;
+  font-style: italic;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+} */
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h2 {
+  font-family: "Cinzel", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input,
+textarea {
+  font-family: "Cardo", serif;
+  padding: 10px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+
+button {
+  font-family: "Lora", serif;
+  background-color: #534646;
+  color: white;
+  padding: 8px 20px;
+  border: 1px solid white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.note-box hr {
+  border: none;
+  border-top: 2px solid #ccc;
+  margin: 5px 0;
+}
+button:hover {
+  background-color: #685e59;
+  transform: scale(1.05);
+}
+
+/* .edit-list-note {
+  text-align: right;
+  font-family: "Cinzel", sans-serif;
+  font-weight: 500;
+  font-size: 30px; */
+/*}*/
+.list-note {
+  display: grid; /* Kembali ke grid */
+  grid-template-columns: repeat(5, 1fr); /* 4 kolom */
+  gap: 20px; /* Jarak antar kotak catatan */
+  padding: 5px;
+}
+
+.list-note article {
+  background-color: white;
+  border: 2px solid rgb(86, 73, 28);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 20px;
+  min-height: 200px;
+  max-height: 300px;
+  transition: transform 0.3s ease;
+}
+
+.list-note article:hover {
+  transform: scale(1.05);
+}
+
+.note-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Isi tidak terpusat */
+  flex-grow: 1;
+}
+
+h3 {
+  font-family: "Homemade Apple", cursive;
+  font-weight: 200;
+  font-size: 20px;
+  color: rgb(25, 25, 29);
+  text-align: center;
+  margin: 0;
+}
+
+p {
+  flex-grow: 1;
+  margin: 0;
+}
+
+.footer-notes {
+  text-align: center;
+  font-family: "Mrs Saint Delafield", cursive;
+  font-weight: 400;
+  font-size: 32px;
+  color: #ddd;
+}
+
+.form-note {
+  margin-top: 20px;
+}

@@ -1,0 +1,31 @@
+input:focus-visible {
+  appearance: none;
+  outline: none;
+
+  box-shadow: 0 0 0 2px rgba(54, 61, 68, 0.65);
+}
+
+label:has(+ input:focus-visible) {
+  font-weight: bold;
+}
+input {
+  border: 1px solid #333333;
+}
+input[type="radio"],
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: rgb(22, 19, 18);
+}
+input:invalid {
+  border: 1.5px solid rgb(14, 13, 13);
+}
+
+form {
+  max-width: 300px;
+}
+
+.date-code {
+  display: flex;
+
+  gap: 1rem;
+}

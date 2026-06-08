@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&family=Cardo:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=Cinzel:wght@400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Mrs+Saint+Delafield&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+  </head>
+  <body>
+    <header>
+      <app-bar data-note-bar="~ Note Apps"></app-bar>
+      <!-- <hr /> -->
+      <div class="wrapper">
+        <div class="image-grid"></div>
+      </div>
+    </header>
+    <main>
+      <div class="wrapper">
+        <div class="container">
+          <section>
+            <div class="atur-space-hr">
+              <h2 tabindex="0" class="title-note-list">Add Title Note</h2>
+              <hr />
+              <form id="title-note">
+                <div>
+                  <label for="add-title-note"></label>
+                  <input
+                    id="add-title-note"
+                    type="text"
+                    name="title"
+                    placeholder="enter title"
+                    required
+                  />
+                </div>
+                <div class="form-note">
+                  <h2 tabindex="0" class="title-note-list">
+                    Write down your Note
+                  </h2>
+                  <hr />
+
+                  <textarea
+                    name="notes"
+                    rows="5"
+                    cols="30"
+                    placeholder="write note here..."
+                  ></textarea>
+                  <br />
+                  <button id="add-submit-note" type="submit">save</button>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section>
+            <edit-list-note data-note-id="note1"></edit-list-note>
+
+            <div class="container">
+              <section>
+                <section tabindex="0" id="notesList" class="list-note">
+                  <article tabindex="0" class="note-item" data-noteid="note1">
+                    <div class="note-box">
+                      <h3 class="note-title">Doaku hari ini dan seterusnya</h3>
+                      <hr />
+                      <div class="note-description">
+                        <p class="note-content">Mamaku semoga sehat selalu</p>
+                      </div>
+
+                      <button data-testid="DeleteButton">Delete</button>
+                      <button data-testid="ArchiveButton">Archive This</button>
+                    </div>
+                  </article>
+                </section>
+              </section>
+            </div>
+          </section>
+          <archive-note data-note-id="note1"></archive-note>
+          <section tabindex="0" id="archiveList" class="archive-note">
+            <article tabindex="0" class="archive-item" data-noteid="note1">
+              <div class="note-box">
+                <h3 class="note-title">Doaku hari ini dan seterusnya</h3>
+                <hr />
+                <div class="note-description">
+                  <p class="note-content">Mamaku semoga sehat selalu</p>
+                </div>
+                <button>Delete</button>
+              </div>
+            </article>
+            <div>
+              <section></section>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <custom-footer data-note-footer="by Andini Aisyah H."></custom-footer>
+      <!-- <script src="sample-data.js" type="module"></script> -->
+      <script src="main.js" type="module"></script>
+      <script type="module" src="web-component/appBar.js"></script>
+      <script type="module" src="web-component/editListNote.js"></script>
+      <script type="module" src="web-component/footer.js"></script>
+      <script type="module" src="web-component/archive-note.js"></script>
+      <script src="Mengasync/Request.js"></script>
+      <!-- <script src="bundle.js" defer></script> -->
+    </footer>
+  </body>
+</html>

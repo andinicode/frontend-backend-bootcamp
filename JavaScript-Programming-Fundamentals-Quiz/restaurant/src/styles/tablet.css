@@ -1,0 +1,9 @@
+@media screen and (min-width: 659px) and (max-width: 1279px) {
+	.restaurant {
+		flex-basis: 324px;
+	}
+
+	.hero__container h3 {
+		font-size: 26px;
+	}
+}

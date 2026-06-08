@@ -1,0 +1,9 @@
+@media screen and (min-width: 1280px) {
+	main {
+		max-width: 1440px;
+	}
+
+	.hero__container h3 {
+		font-size: 32px;
+	}
+}
